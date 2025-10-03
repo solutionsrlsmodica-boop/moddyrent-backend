@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tab1",
+    "name": "Tabacchi Centro Storico",
+    "username": "tab1",
+    "password": "tabacchi123"
+  },
+  {
+    "id": "tab2",
+    "name": "Tabacchi Modica Alta",
+    "username": "tab2",
+    "password": "tabacchi123"
+  }
+]
